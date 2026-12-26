@@ -1,4 +1,4 @@
-# Spoke | Capital Bikeshare demand analysis
+# RideStats · Capital Bikeshare demand analysis
 
 **When should a bike-share operator schedule one three-hour support shift each day?**
 
@@ -14,7 +14,7 @@ I used Python and SQL to analyze **3.29 million rentals** in Washington, DC. The
 
 - **Browser** — Save `dashboard.html` using the download link above and open it in a browser. You can also use GitHub’s download button on the [dashboard file](reports/dashboard.html). Select a year and day type, inspect an hour, sort months or export a CSV. The shift test has a fixed evaluation period. The dashboard works offline.
 - **Excel** — Open [Shift-coverage.xlsx](reports/Shift-coverage.xlsx). Change the yellow start hour in **Coverage C22** from 13 to 12 or 17. The workbook recomputes how many weekend and holiday rides fall inside the shift. The Windows and Hourly sheets show the arithmetic.
-- **Power BI Desktop** — Download the full project. Open [Spoke.pbip](powerbi/Spoke.pbip) on Windows and click **Refresh** to populate the embedded historical dataset. See the [Power BI guide](powerbi/README.md).
+- **Power BI Desktop** — Download the full project. Open [RideStats.pbip](powerbi/RideStats.pbip) on Windows and click **Refresh** to populate the embedded historical dataset. See the [Power BI guide](powerbi/README.md).
 
 ### What the test found
 

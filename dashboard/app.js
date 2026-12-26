@@ -135,7 +135,7 @@ $("download").onclick=()=>{
   const data=current==="demand"?[headings,...monthRows]:current==="shifts"?[compareHead,...scoresCsv]:[["Metric","Value"],...Object.entries(qa)];
   const csv=data.map(r=>r.join(",")).join("\r\n")+"\r\n";
   const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
-  a.download="spoke-"+current+ (current==="demand"?"-"+($("yr").value==="0"?"2011-12":$("yr").value)+"-"+({all:"all",1:"workdays",0:"weekends-holidays"})[$("days").value]:"")+".csv";
+  a.download="ridestats-"+current+ (current==="demand"?"-"+($("yr").value==="0"?"2011-12":$("yr").value)+"-"+({all:"all",1:"workdays",0:"weekends-holidays"})[$("days").value]:"")+".csv";
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
 render();

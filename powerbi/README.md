@@ -1,6 +1,6 @@
 # Power BI Desktop project
 
-Open **Spoke.pbip** in a current version of Power BI Desktop for Windows. Keep the two adjacent folders together. If prompted, enable Power BI project and enhanced report format support. Select **Home → Refresh** after opening. The project contains an embedded historical extract, so the refresh requires no local CSV path or account credentials.
+Open **RideStats.pbip** in a current version of Power BI Desktop for Windows. Keep the original report and model folders together. The older project file still opens the same report. If prompted, enable Power BI project and enhanced report format support. Select **Home → Refresh** after opening. The project contains an embedded historical extract, so the refresh requires no local CSV path or account credentials.
 
 The Year and Day type slicers filter three cards and three charts. Switch to 2012 and compare workdays with weekends and holidays. Select a month or hour to explore how the mix of casual and registered rides changes.
 

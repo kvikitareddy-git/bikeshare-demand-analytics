@@ -16,7 +16,7 @@ with sqlite3.connect(ROOT / 'build/rides.db') as db:
 ink, teal, orange, bg = '#0c3836', '#067c72', '#cd5718', '#f6f8f4'
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), sharey=True, facecolor=bg)
 fig.subplots_adjust(left=.065, right=.972, top=.715, bottom=.185, wspace=.13)
-fig.text(.047,.91,'SPOKE    /    CAPITAL BIKESHARE                                       2012     •     WASHINGTON, DC',
+fig.text(.047,.91,'RIDESTATS    /    CAPITAL BIKESHARE                                   2012     •     WASHINGTON, DC',
          size=9, color=teal, weight='bold')
 fig.text(.046,.799,'When should a three-hour support shift start?', size=22, color=ink, weight='bold')
 for ax, key, label, color in zip(axes, ['Workday', 'Weekend or holiday'],

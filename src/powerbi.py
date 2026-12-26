@@ -81,7 +81,7 @@ def visual(i, kind, title, position, bindings):
 
 
 def make_report():
-    save(PBI/'Spoke.pbip', dict(version='1.0', artifacts=[{'report': {'path': 'Spoke.Report'}}],
+    save(PBI/'RideStats.pbip', dict(version='1.0', artifacts=[{'report': {'path': 'Spoke.Report'}}],
          settings=dict(enableAutoRecovery=True)), 'pbip/pbipProperties/1.0.0')
     save(REPORT/'definition.pbir', dict(version='4.0', datasetReference={
          'byPath': {'path': '../Spoke.SemanticModel'}}), 'item/report/definitionProperties/2.0.0')
@@ -90,7 +90,7 @@ def make_report():
     save(DEFINITION/'report.json', dict(themeCollection={}), 'item/report/definition/report/2.1.0')
     save(DEFINITION/'pages/pages.json', dict(pageOrder=[PAGE], activePageName=PAGE),
          'item/report/definition/pagesMetadata/1.0.0')
-    save(DEFINITION/'pages'/PAGE/'page.json', dict(name=PAGE, displayName='Capital Bikeshare demand',
+    save(DEFINITION/'pages'/PAGE/'page.json', dict(name=PAGE, displayName='RideStats · Capital Bikeshare demand',
          displayOption='FitToPage', width=1280, height=720), 'item/report/definition/page/1.4.0')
     visual(1, 'slicer', '', (15, 12, 160, 112), {'Values': ['Year']})
     visual(2, 'slicer', '', (185, 12, 225, 112), {'Values': ['Day type']})
