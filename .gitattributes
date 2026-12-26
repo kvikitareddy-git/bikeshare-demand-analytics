@@ -1,0 +1,3 @@
+data/hour.csv -text whitespace=cr-at-eol
+*.xlsx binary
+*.png binary
