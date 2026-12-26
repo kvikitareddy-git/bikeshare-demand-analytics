@@ -2,15 +2,17 @@
 
 **When should a bike-share operator schedule one three-hour support shift each day?**
 
-A single evening shift fits workdays well. On weekends and holidays, moving the shift to **noon–3 pm** would have placed **39,727 more recorded rides** inside support hours in the 2012 test sample. Both schedules use the same number of staff-hours for a team of fixed size.
+**5–8 pm on workdays, noon–3 pm on weekends and holidays.** Compared with an evening shift every day, this schedule would have covered **39,727 more recorded rides** with the same staff-hours in the 2012 test sample.
+
+I used Python and SQL to analyze **3.29 million rentals** in Washington, DC. The Excel workbook lets you test alternate hours, and the dashboard shows how demand changes by month and day type.
 
 ![Two hourly ride profiles showing the evening workday peak and midday weekend peak](reports/coverage.png)
 
-[Interactive dashboard](reports/dashboard.html) · [Excel scenario workbook](reports/Shift-coverage.xlsx) · [Power BI project](powerbi/) · [Operations brief](reports/brief.md) · [SQL analysis](sql/analysis.sql)
+[Download the dashboard](https://github.com/kvikitareddy-git/bikeshare-demand-analytics/raw/refs/heads/main/reports/dashboard.html) · [Download the Excel workbook](https://github.com/kvikitareddy-git/bikeshare-demand-analytics/raw/refs/heads/main/reports/Shift-coverage.xlsx) · [Power BI project](powerbi/) · [Operations brief](reports/brief.md) · [SQL analysis](sql/analysis.sql)
 
 ### Explore the results
 
-- **Browser** — Download [dashboard.html](reports/dashboard.html) using GitHub’s raw download button. Open the file in a browser. Select a year and day type, inspect an hour, sort months or export a CSV. The shift test has a fixed evaluation period. The dashboard works offline.
+- **Browser** — Save `dashboard.html` using the download link above and open it in a browser. You can also use GitHub’s download button on the [dashboard file](reports/dashboard.html). Select a year and day type, inspect an hour, sort months or export a CSV. The shift test has a fixed evaluation period. The dashboard works offline.
 - **Excel** — Open [Shift-coverage.xlsx](reports/Shift-coverage.xlsx). Change the yellow start hour in **Coverage C22** from 13 to 12 or 17. The workbook recomputes how many weekend and holiday rides fall inside the shift. The Windows and Hourly sheets show the arithmetic.
 - **Power BI Desktop** — Download the full project. Open [Spoke.pbip](powerbi/Spoke.pbip) on Windows and click **Refresh** to populate the embedded historical dataset. See the [Power BI guide](powerbi/README.md).
 
