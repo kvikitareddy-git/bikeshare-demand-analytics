@@ -1,0 +1,4 @@
+segment,days,total,fixed,tailored,days_ahead,difference,fixed_pct,tailored_pct,change_pp
+Weekend or holiday,112,602426,114662,154389,105,39727,19.033,25.628,6.595
+Workday,238,1396744,414047,414047,0,0,29.644,29.644,0.0
+All days,350,1999170,528709,568436,105,39727,26.446,28.434,1.987

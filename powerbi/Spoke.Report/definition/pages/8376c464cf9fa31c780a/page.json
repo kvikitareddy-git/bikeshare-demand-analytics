@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
+  "name": "8376c464cf9fa31c780a",
+  "displayName": "Capital Bikeshare demand",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

@@ -1,0 +1,12 @@
+{
+  "source_rows": 17379,
+  "duplicates_removed": 0,
+  "observed_hours": 17379,
+  "calendar_slots": 17544,
+  "absent_slots": 165,
+  "complete_days": 655,
+  "partial_days": 76,
+  "total_rides": 3292679,
+  "casual": 620017,
+  "registered": 2672662
+}

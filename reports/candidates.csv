@@ -1,0 +1,67 @@
+segment,start_hour,covered,priority
+All days,17,301814,1
+All days,16,301782,2
+All days,15,257548,3
+All days,18,243308,4
+All days,14,202089,5
+All days,7,191630,6
+All days,12,187900,7
+All days,13,187053,8
+All days,8,182613,9
+All days,19,181500,10
+All days,11,179051,11
+All days,10,159010,12
+All days,6,157746,13
+All days,9,148586,14
+All days,20,137701,15
+All days,21,103178,16
+All days,5,76556,17
+All days,0,29774,18
+All days,4,25796,19
+All days,1,18479,20
+All days,2,11254,21
+All days,3,9797,22
+Weekend or holiday,12,91011,1
+Weekend or holiday,13,90481,2
+Weekend or holiday,14,89543,3
+Weekend or holiday,11,86811,4
+Weekend or holiday,15,86658,5
+Weekend or holiday,16,80930,6
+Weekend or holiday,10,77180,7
+Weekend or holiday,17,71334,8
+Weekend or holiday,9,60810,9
+Weekend or holiday,18,59474,10
+Weekend or holiday,19,47834,11
+Weekend or holiday,8,43470,12
+Weekend or holiday,20,37972,13
+Weekend or holiday,21,30339,14
+Weekend or holiday,7,25984,15
+Weekend or holiday,0,18258,16
+Weekend or holiday,6,13570,17
+Weekend or holiday,1,12731,18
+Weekend or holiday,2,7587,19
+Weekend or holiday,5,5850,20
+Weekend or holiday,3,3719,21
+Weekend or holiday,4,2972,22
+Workday,17,230480,1
+Workday,16,220852,2
+Workday,18,183834,3
+Workday,15,170890,4
+Workday,7,165646,5
+Workday,6,144176,6
+Workday,8,139143,7
+Workday,19,133666,8
+Workday,14,112546,9
+Workday,20,99729,10
+Workday,12,96889,11
+Workday,13,96572,12
+Workday,11,92240,13
+Workday,9,87776,14
+Workday,10,81830,15
+Workday,21,72839,16
+Workday,5,70706,17
+Workday,4,22824,18
+Workday,0,11516,19
+Workday,3,6078,20
+Workday,1,5748,21
+Workday,2,3667,22

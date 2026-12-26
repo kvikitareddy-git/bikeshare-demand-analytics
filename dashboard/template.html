@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoke • Capital Bikeshare demand</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="logo"><svg width="33" height="33" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="20" cy="20" r="17"/><path d="M20 3v34M3 20h34M8 8l24 24M8 32 32 8"/></g><circle cx="20" cy="20" r="6" fill="#ffab65"/></svg>Spoke</div>
+  <nav aria-label="Report pages"><button data-page="demand" aria-pressed="true">Demand</button><button data-page="shifts" aria-pressed="false">Shift test</button><button data-page="quality" aria-pressed="false">Data checks</button></nav>
+  <button id="download"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Export CSV</button>
+</div></header>
+<main class="wrap">
+  <section id="demand">
+    <div class="head"><div><p class="eyebrow">Capital Bikeshare &nbsp; / &nbsp; Washington, DC</p><h1>Ridership overview</h1></div>
+    <div class="filters">
+      <label>Period<select id="yr"><option value="0">2011 – 2012</option><option>2011</option><option>2012</option></select></label>
+      <label>Day type<select id="days"><option value="all">All days</option><option value="1">Workdays</option><option value="0">Weekends &amp; holidays</option></select></label>
+      <button id="reset">Reset</button>
+    </div></div>
+    <div class="kpis panel" id="metrics" aria-live="polite"></div>
+    <div class="row">
+      <article class="panel chart">
+        <div class="barhead"><h2>Hourly demand</h2><div class="legend"><span>Registered</span><span>Casual</span></div></div>
+        <p>Average rides per recorded hour</p>
+        <div id="hourly"></div>
+        <div id="readout" class="readout" aria-live="polite"></div>
+      </article>
+      <aside>
+        <div class="eyebrow">Scheduling insight</div>
+        <div class="bike" aria-hidden="true"><svg viewBox="0 0 110 65" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="23" cy="41" r="19"/><circle cx="87" cy="41" r="19"/><path d="M23 41 39 16h34L52 41H23m28-1L36 8h-7m4 0h11m43 33L69 4h15l2 3-3 4"/><circle cx="52" cy="41" r="4"/></svg></div>
+        <h2 id="window"></h2><p id="insight"></p>
+        <button id="testLink">See the 2012 shift test <span aria-hidden="true">→</span></button>
+      </aside>
+    </div>
+    <article class="panel panelpad">
+      <div class="barhead"><h2>Week at a glance</h2><div class="scale">Low <i></i> High</div></div>
+      <p>Average rides by weekday and hour. Blank cells have no observations.</p>
+      <div id="heat"></div><div class="readout" id="heatinfo" aria-live="polite"></div>
+    </article>
+    <article class="panel panelpad">
+      <div class="barhead"><h2>Monthly trends</h2><button id="sort">Sort by rides ↓</button></div>
+      <p>Ride totals and rates for the selected days</p>
+      <div class="scroll"><table id="months"></table></div>
+    </article>
+  </section>
+  <section id="shifts" hidden>
+    <p class="eyebrow">Operations &nbsp; / &nbsp; 2012 holdout</p><h1>When should a three-hour shift start?</h1>
+    <p class="intro">Both schedules use three hours per day. We picked the busiest windows in 2011 and measured their coverage on complete days in 2012. The filters on the Demand page do not affect this test.</p>
+    <div id="results" class="kpis panel"></div>
+    <article class="panel panelpad">
+      <h2>One fixed shift or different hours by day type?</h2>
+      <p id="strategy"></p><div class="scroll"><table id="compare"></table></div>
+      <p id="win"></p>
+    </article>
+    <article class="panel panelpad">
+      <h2>What the operations team could test</h2>
+      <p class="copy">Check the pattern against recent station data. On comparable weekends, rotate a midday support shift across station groups. Track minutes without bikes or free docks, requests per staff-hour and overtime. Keep an evening service threshold so the change cannot hide a new gap.</p>
+      <p class="copy">These records measure completed rentals. They cannot tell us how many people were turned away, how often a bicycle needed service or whether staffing would increase rentals.</p>
+    </article>
+  </section>
+  <section id="quality" hidden>
+    <p class="eyebrow">Source &nbsp; / &nbsp; UCI Bike Sharing</p><h1>Data checks</h1>
+    <p class="intro">January 2011 through December 2012. One row per observed local hour across the network.</p>
+    <div id="qa" class="kpis panel"></div>
+    <article class="panel panelpad">
+      <h2>How to read this report</h2><div id="audit"></div>
+      <p class="copy">The pipeline checks the source file, hour range, dates, holidays, day types, unique keys and the sum of registered and casual rides. Any conflicting key or count stops the build.</p>
+      <p class="copy">A workday is a weekday outside the source holiday calendar. A weekday shown under weekends and holidays represents holidays only. Small samples can distort averages. Select a cell to see the number of recorded hours behind it.</p>
+    </article>
+  </section>
+  <footer><span>Spoke &nbsp; / &nbsp; Historical operations study</span><a href="https://doi.org/10.24432/C5W894" target="_blank" rel="noopener">H. Fanaee-T, UCI Bike Sharing · CC BY 4.0 ↗</a></footer>
+</main>
+<script>const DATA=/*DATA*/;
+/*SCRIPT*/</script>
+</body>
+</html>
