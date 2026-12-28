@@ -8,7 +8,7 @@ I used Python and SQL to analyze **3.29 million rentals** in Washington, DC. The
 
 ![Two hourly ride profiles showing the evening workday peak and midday weekend peak](reports/coverage.png)
 
-[Download the dashboard](https://github.com/kvikitareddy-git/bikeshare-demand-analytics/raw/refs/heads/main/reports/dashboard.html) · [Download the Excel workbook](https://github.com/kvikitareddy-git/bikeshare-demand-analytics/raw/refs/heads/main/reports/Shift-coverage.xlsx) · [Power BI project](powerbi/) · [Operations brief](reports/brief.md) · [SQL analysis](sql/analysis.sql)
+[Download the dashboard](https://github.com/kvikitareddy-git/RideStats/raw/refs/heads/main/reports/dashboard.html) · [Download the Excel workbook](https://github.com/kvikitareddy-git/RideStats/raw/refs/heads/main/reports/Shift-coverage.xlsx) · [Power BI project](powerbi/) · [Operations brief](reports/brief.md) · [SQL analysis](sql/analysis.sql)
 
 ### Explore the results
 
